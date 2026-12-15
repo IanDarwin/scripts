@@ -1,0 +1,5 @@
+#!/bin/sh
+
+# Need to restart often, it it doesn't remember the playlist
+
+vlc ~/Music/all.m3u >/dev/null 2>&1 &

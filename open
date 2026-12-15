@@ -106,7 +106,7 @@ do
 		*.pro)
 			designer3 "{$f}" &;;
 		*.pdf)	
-			PDFERS="qpdfview evince okular kpdf xpdf"
+			PDFERS="pdfshow qpdfview evince okular kpdf xpdf"
 			FOUND=no
 			for peeper in $PDFERS; do
 				if [ -x /usr/bin/$peeper -o -x /usr/local/bin/$peeper ]; then

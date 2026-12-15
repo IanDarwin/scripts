@@ -1,0 +1,13 @@
+#!/bin/sh
+
+# atl - add to list - version for mlmmj lists
+
+if [ $# ~= 2 ]; then
+	echo Usage: "$0 user list" >&2
+	exit 1
+fi
+
+USER=$1
+LIST=$2
+
+doas -u _smtpd /usr/local/bin/mlmmj-sub -L /var/spool/mlmmj/${LIST}/ -a ${USER}
