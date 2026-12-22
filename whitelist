@@ -9,6 +9,11 @@ WHITELIST=/etc/rspamd/local.d/whitelist.sender.domain.map
 	exit 1
 }
 
+if [ -g == $1 ]; then
+	rg $2 ${WHITELIST}
+	exit $?
+fi
+
 for IP
 do
 
