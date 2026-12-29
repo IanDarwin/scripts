@@ -1,0 +1,20 @@
+#!/bin/sh
+
+# mktc - make a t.c file
+# useful for quick prototyping
+
+[ -f t.c ] && {
+	echo $0: t.c already in $PWD
+	exit 1
+}
+
+cat>t.c <<!
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, char **argv) {
+	// Write some code here, dude!
+}
+!
+
+ls -l t.c
